@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>My Shopping Cart</h1>
+
+  <!-- Cart Items -->
+  <div class="cart-item">
+    <h3 class="item-name">Apple</h3>
+    <p class="item-price">10</p>
+    <div class="quantity">
+      <button class="minus">-</button>
+      <span class="item-quantity">1</span>
+      <button class="plus">+</button>
+    </div>
+    <button class="like">❤️</button>
+    <button class="delete">🗑️</button>
+  </div>
+
+  <div class="cart-item">
+    <h3 class="item-name">Banana</h3>
+    <p class="item-price">5</p>
+    <div class="quantity">
+      <button class="minus">-</button>
+      <span class="item-quantity">1</span>
+      <button class="plus">+</button>
+    </div>
+    <button class="like">❤️</button>
+    <button class="delete">🗑️</button>
+  </div>
+
+  <div class="cart-item">
+    <h3 class="item-name">Orange</h3>
+    <p class="item-price">8</p>
+    <div class="quantity">
+      <button class="minus">-</button>
+      <span class="item-quantity">1</span>
+      <button class="plus">+</button>
+    </div>
+    <button class="like">❤️</button>
+    <button class="delete">🗑️</button>
+  </div>
+
+  <!-- Total Price -->
+  <p>Total: $<span id="total-price">0</span></p>
+
+  <script src="cart.js"></script>
+</body>
+</html>
